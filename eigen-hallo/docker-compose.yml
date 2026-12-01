@@ -1,0 +1,12 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      # <app-id>_<service>_1
+      APP_HOST: eigen-hallo_web_1
+      APP_PORT: 80
+
+  web:
+    image: traefik/whoami:v1.10.1
+    restart: on-failure

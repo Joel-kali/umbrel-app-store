@@ -1,0 +1,23 @@
+manifestVersion: 1
+id: eigen-hallo
+category: developer
+name: Hallo
+version: "1.10.1"
+tagline: Testapp für den eigenen App-Store
+description: >-
+  Kleine Test-App (traefik/whoami), die prüft, ob der eigene Community-App-Store
+  funktioniert. Zeigt beim Aufruf Infos über die eingehende Anfrage an.
+  Kann nach dem Test wieder deinstalliert werden.
+releaseNotes: ""
+developer: Traefik Labs
+website: https://github.com/traefik/whoami
+dependencies: []
+repo: https://github.com/traefik/whoami
+support: https://github.com/traefik/whoami/issues
+port: 3190
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: Eigene Apps
+submission: ""
