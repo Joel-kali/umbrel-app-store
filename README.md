@@ -16,7 +16,7 @@ eigen-<name>/
 
 1. Ordner `eigen-<name>` anlegen, Manifest und Compose aus `eigen-hallo` kopieren.
 2. In `umbrel-app.yml`: `id`, `name`, `version`, `tagline`, `description` und einen
-   freien `port` setzen (belegt: 3187 PaketRadar, 3190 Hallo).
+   freien `port` setzen (belegt: 3187 PaketRadar, 3190 Hallo, 8091 DartVision).
 3. In `docker-compose.yml`: `APP_HOST: eigen-<name>_<service>_1` und `APP_PORT`
    auf den internen Port des Containers setzen.
 4. Persistente Daten über `${APP_DATA_DIR}/data:/data` einbinden.
